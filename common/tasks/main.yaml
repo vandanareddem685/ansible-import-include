@@ -8,9 +8,9 @@
   tags:
   - hi
 
-- name: change teh variables
-  set_fact:
-    OS: "Debian"
+# - name: change teh variables
+#   set_fact:
+#     OS: "Debian"
 
 - name: msg-3
   debug:
