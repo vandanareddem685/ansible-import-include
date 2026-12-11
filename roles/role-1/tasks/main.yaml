@@ -1,5 +1,5 @@
 - name: call common module
-  include_role:
+  import_role:
     name: common
   when: OS == "RedHat"
   tags:
